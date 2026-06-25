@@ -58,7 +58,7 @@ ireland-rental-affordability-analysis/
 6. Most unaffordable bedroom type in 2024
 
 ## Dashboard
-[View the live interactive dashboard on Tableau Public](https://public.tableau.com/app/profile/shanjai.c)
+[View the live interactive dashboard on Tableau Public](https://public.tableau.com/app/profile/shanjai.c/viz/IrelandRentalAffordabilityCrisis/Dashboard2)
 
 ## Recommendations
 Based on the analysis:
